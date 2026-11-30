@@ -16,6 +16,6 @@ I turn messy, multi-source data into clean datasets, clear dashboards and models
 | [Big Data Analytics with Spark](https://github.com/affanahmad66/big-data-analytics-spark) | 800K+ crime records analysed with Spark SQL, plus a Spark MLlib classification pipeline |
 
 ### Get in touch
-Open to Data Analyst roles in the New York / New Jersey area, no visa sponsorship required.
+Open to Data Analyst roles in the New York / New Jersey area.
 
 [LinkedIn](https://www.linkedin.com/in/affanahmad66/) · affanahmad66@gmail.com
