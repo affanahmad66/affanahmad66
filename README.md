@@ -18,4 +18,4 @@ I turn messy, multi-source data into clean datasets, clear dashboards and models
 ### Get in touch
 Open to Data Analyst roles in the New York / New Jersey area.
 
-[LinkedIn](https://www.linkedin.com/in/affanahmad66/) · affanahmad66@gmail.com
+[LinkedIn](https://www.linkedin.com/in/affanahmad66/) · affankhan66@gmail.com
